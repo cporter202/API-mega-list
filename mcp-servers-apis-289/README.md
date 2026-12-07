@@ -297,6 +297,7 @@
 | [Zillow & Zumper Scraper](https://apify.com/lentic_clockss/us-real-estate-scraper?fpr=p2hrc6) | Scrape US real estate listings from Zillow (for-sale) and Zumper (rentals) in one run. Get prices, beds, baths, sqft, GPS coordinates, photos, amenities, phone numbers, ratings, and more. Aggregated... |
 | [Zillow MCP Server](https://apify.com/afanasenko/zillow-mcp-server?fpr=p2hrc6) | MCP server exposing Zillow property + agent data as 3 tools: search by ZIP, search by URL, lookup by zpid. Connect Claude Desktop, Cursor, ChatGPT to /mcp endpoint. Pay-per-property pricing — $0.08 on... |
 | [Zillow Scraper — Property Listings & Agent Leads](https://apify.com/khadinakbar/zillow-all-in-one-scraper?fpr=p2hrc6) | Scrape Zillow listings with 40+ fields: address, price, Zestimate, price history, agent contact info, school ratings, walk score & more MCP-ready. $4.00/1K. |
+| [🎬 Kling AI Official Remote MCP](https://kling.ai/mcp/plugin) | Official Kling AI (Global) Streamable HTTP + OAuth 2.1 MCP server for text-to-video, image-to-video, Omni-Ref consistency, motion control, and 4K image generation across Claude, Cursor, Codex, and MCP agents ([Agent Skills](https://github.com/klingai-tech/skills)). |
 
 ---
 
