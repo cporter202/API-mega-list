@@ -146,7 +146,7 @@ This collection contains **11,860 ready-to-use APIs** that you can integrate dir
 - [Jobs](./jobs-apis-1149/) - 1,149 APIs
 - [Lead Generation](./lead-generation-apis-4431/) - 4,431 APIs
 - [Marketing](./marketing-apis-290/) - 290 APIs
-- [MCP Servers](./mcp-servers-apis-289/) - 289 APIs
+- [MCP Servers](./mcp-servers-apis-289/) - 290 APIs
 - [News](./news-apis-537/) - 537 APIs
 - [Open Source](./open-source-apis-84/) - 84 APIs
 - [Other](./other-apis-1944/) - 1,944 APIs
