@@ -4,7 +4,7 @@
 
 **Organized APIs by Category**
 
-**289 APIs in this category**
+**290 APIs in this category**
 
 | API Name | Description |
 |----------|-------------|
@@ -102,6 +102,7 @@
 | [Fast Instagram Profile Scraper V2](https://apify.com/iskander/instagram-profile-scraper-v2?fpr=p2hrc6) | No account/cookies required Fetches public profile info for multiple Instagram accounts. |
 | [Fast Website Content Crawler](https://apify.com/6sigmag/fast-website-content-crawler?fpr=p2hrc6) | A high-performance web scraper that rapidly extracts and analyzes content from multiple websites simultaneously. Perfect for competitive research, content aggregation, and website structure analysis. |
 | [Figma Mcp Server](https://apify.com/bhansalisoft/figma-mcp-server?fpr=p2hrc6) | Figma Mcp Server unique tool for integration Figma  design into AI Tool for generate Figma Design to Real Html page |
+| [Floo MCP Server](https://getfloo.com/docs/guides/mcp) | Remote MCP server (Streamable HTTP at https://api.getfloo.com/mcp, auth via OAuth or Bearer FLOO_KEY) that lets agents build and run production web apps: hosting, Postgres, auth, scheduled jobs, file storage, secrets and logs. 40 tools including list_apps, create_app, plan_deploy and get_logs. |
 | [France Company KYC — SIREN, Officers & Financials &#124; $4/1K](https://apify.com/bovi/companies-france?fpr=p2hrc6) | Verify French counterparties in one call: SIREN/SIRET identity, active status, officers (dirigeants), revenue & net income — straight from official SIRENE/RNE government data. KYC, compliance & B2B... |
 | [France Government Data API](https://apify.com/lentic_clockss/france-data-search?fpr=p2hrc6) | Search France business, property, health, legal, and procurement data in one run. Get normalized results fast for research and workflow automation. |
 | [G2 Reviews & Products Scraper](https://apify.com/automation-lab/g2-scraper?fpr=p2hrc6) | Scrape G2.com reviews, ratings, and product data. Extract NPS scores, reviewer sentiment, ease-of-use ratings, switching data, and product lists from 5M+ reviews across 220K+ products. |
