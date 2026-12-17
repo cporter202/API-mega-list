@@ -8,6 +8,7 @@
 
 | API Name | Description |
 |----------|-------------|
+| [🧭 Radar Agent Tools — 1,105-Tool Hosted MCP](https://radarbg.com/mcp) | Hosted Streamable-HTTP MCP with 1,105 deterministic tools for B2B, EU compliance, crypto/DeFi, customs/tariffs, e-invoice and web ops. 100-call free trial key (no card), $5 Prepaid Pass or x402 USDC pay-per-call. Open-source MIT repo: https://github.com/Radarbg/radar-mcp-server |
 | [⚖️ Legal MCP — AI Court Records Search](https://apify.com/nexgendata/legal-mcp-server?fpr=p2hrc6) | MCP server for AI agents to search public court records. Connect Claude, GPT or any AI to legal databases. 1 tool for legal research & due diligence. |
 | [⚽ Sports MCP — AI Scores & Analytics](https://apify.com/nexgendata/sports-mcp-server?fpr=p2hrc6) | 🏈 Sports scores, live games, NFL NBA MLB NHL stats MCP server for AI agents (Claude Desktop, Cursor, OpenAI Agents SDK, Vercel AI SDK). Live scores + schedules + team stats + player data across major... |
 | [✈️ Travel MCP — AI Hotel & Flight Search](https://apify.com/nexgendata/travel-mcp-server?fpr=p2hrc6) | MCP server letting AI agents (Claude Desktop, Cursor, n8n, OpenAI Agents SDK) search hotels, flights, vacation rentals, and reviews across Booking.com, Airbnb, and TripAdvisor. Pay-per-result, no... |
