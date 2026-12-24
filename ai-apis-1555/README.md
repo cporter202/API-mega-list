@@ -4,7 +4,7 @@
 
 **Organized APIs by Category**
 
-**1,555 APIs in this category**
+**1,556 APIs in this category**
 
 | API Name | Description |
 |----------|-------------|
@@ -962,6 +962,7 @@
 | [NJ UCC Lien Scraper - Debtor Filing Search API](https://apify.com/pink_comic/nj-ucc-lien-search?fpr=p2hrc6) | Scrape New Jersey UCC lien filings by organization, individual debtor, or filing number. Get debtor names, filing status, filing dates, lapsed/active flags, and NJ business entity enrichment for... |
 | [NLWeb Compliance Checker](https://apify.com/alizarin_refrigerator-owner/nlweb-compliance-checker?fpr=p2hrc6) | Check if websites implement Microsoft's NLWeb (Natural Language Web) protocol for AI assistant compatibility. A comprehensive AI-readiness score and actionable recommendations. NLWeb (Natural Language... |
 | [NOAA Weather Alerts Intelligence - Severe Weather Risk API](https://apify.com/benthepythondev/noaa-weather-alerts-intelligence?fpr=p2hrc6) | Extract real-time NOAA weather alerts (tornado, hurricane, flood, severe storms) with AI risk scoring (0-100). Monitor severe weather across all US states. Filter by severity, urgency, event type,... |
+| [NoctHost Public Cloud & GPU Pricing API](https://nocthost.com/api/public/v1/gpus) | Unauthenticated live JSON feed for hourly NVIDIA GPU and cloud VPS pricing, VRAM specs, regions, and real-time availability with query filters. |
 | [Nominatim Address Geocoder](https://apify.com/ryanclinton/nominatim-geocoder?fpr=p2hrc6) | Batch geocode addresses to GPS coordinates (forward geocoding) or convert latitude/longitude coordinates back to street addresses (reverse geocoding) using the OpenStreetMap Nominatim API. Powered by... |
 | [Nominatim Geocoding Scraper](https://apify.com/gio21/nominatim-scraper?fpr=p2hrc6) | OpenStreetMap Nominatim geocoding API. Forward (address -> coordinates + place) and reverse (lat/lng -> address). Returns display name, lat/lng, address parts, bounding box, OSM ID/type. Free, no key.... |
 | [Nonprofit 501c3 Explorer - 990 Returns & Revenue Data](https://apify.com/pink_comic/nonprofit-explorer-990-search?fpr=p2hrc6) | Search IRS Form 990 nonprofit filings. Returns revenue, expenses, executive pay, and organizational data. Built for grant researchers, donors, and compliance professionals. Pay per result. |

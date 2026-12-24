@@ -136,7 +136,7 @@ This collection contains **11,860 ready-to-use APIs** that you can integrate dir
 ### Core API Categories
 
 - [Agents](./agents-apis-623/) - 623 APIs
-- [AI](./ai-apis-1555/) - 1,555 APIs
+- [AI](./ai-apis-1555/) - 1,556 APIs
 - [Automation](./automation-apis-5653/) - 5,653 APIs
 - [Business](./business-apis-514/) - 514 APIs
 - [Developer Tools](./developer-tools-apis-4065/) - 4,065 APIs
