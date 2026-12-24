@@ -7,6 +7,8 @@
 
 **The most comprehensive collection of APIs on GitHub** - 11,860 core directory APIs plus 200 sponsored partner listings for building everything from simple automations to full-scale applications.
 
+<sub>Disclosure: Some links in this repo are affiliate links. If you sign up through them, I may earn a commission at no extra cost to you.</sub>
+
 ---
 
 ### 📊 Repository Stats
